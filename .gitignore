@@ -1,0 +1,5 @@
+build/
+out/
+*.class
+node_modules/
+.DS_Store
