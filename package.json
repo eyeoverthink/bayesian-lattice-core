@@ -1,23 +1,26 @@
 {
-  "name": "bayesian-lattice-core",
-  "version": "1.0.0",
-  "type": "module",
-  "description": "Deterministic zero-dependency Java 21+ Beta-Bernoulli CausalGraph, Welford SufficientStats, Formal Concept Lattice, and SVA-ER/1 receipt exporter.",
-  "license": "Apache-2.0",
-  "scripts": {
-    "build": "javac --release 21 -d build src/com/eyeoverthink/bayesian/*.java test/BayesianLatticeCoreTest.java",
-    "test:java": "java -cp build BayesianLatticeCoreTest",
-    "test:interop": "node ./scripts/verify-java-receipt.mjs",
-    "test": "npm run build && npm run test:java && npm run test:interop"
-  },
-  "dependencies": {
-    "@eyeoverthink/sva-gate": "^1.0.0"
-  },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/eyeoverthink/bayesian-lattice-core.git"
-  },
-  "engines": {
-    "node": ">=22.0.0"
-  }
+    "name":  "@eyeoverthink/bayesian-lattice-core",
+    "version":  "1.0.0",
+    "type":  "module",
+    "description":  "Deterministic zero-dependency Java 21+ Beta-Bernoulli CausalGraph, Welford SufficientStats, Formal Concept Lattice, and SVA-ER/1 receipt exporter.",
+    "license":  "Apache-2.0",
+    "scripts":  {
+                    "build":  "javac --release 21 -d build src/com/eyeoverthink/bayesian/*.java test/BayesianLatticeCoreTest.java",
+                    "test:java":  "java -cp build BayesianLatticeCoreTest",
+                    "test:interop":  "node ./scripts/verify-java-receipt.mjs",
+                    "test":  "npm run build \u0026\u0026 npm run test:java \u0026\u0026 npm run test:interop"
+                },
+    "dependencies":  {
+                         "@eyeoverthink/sva-gate":  "^1.0.0"
+                     },
+    "repository":  {
+                       "type":  "git",
+                       "url":  "git+https://github.com/eyeoverthink/bayesian-lattice-core.git"
+                   },
+    "engines":  {
+                    "node":  "\u003e=22.0.0"
+                },
+    "publishConfig":  {
+                          "access":  "public"
+                      }
 }
